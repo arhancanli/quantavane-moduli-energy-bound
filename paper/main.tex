@@ -1,0 +1,110 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.4cm,top=2.1cm,bottom=2.3cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,url}
+\newtheorem{theorem}{Theorem}\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\R}{\mathbb R}\newcommand{\half}{\tfrac12}
+\emergencystretch=1.5em
+\title{\vspace{-8mm}Averaged energy in conformal field theories\\with a moduli space of vacua: a conditional theorem}
+\author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
+\date{Preprint, December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Fliss, Freivogel, Kontou and Pardo Santos conjectured that the smeared null energy in every interacting conformal field theory has a lower bound that does not depend on the state. Farnsworth, Luty and Prilepina proposed that the energy density averaged over a region of size $L$ is at least $-C/L^4$ in every consistent theory in four dimensions. We show under three stated hypotheses that a conformal field theory in dimension $d\ge3$ with a moduli space of vacua has no lower bound on its smeared null energy or energy density that is uniform over its vacua, and that over one fixed vacuum with broken scale invariance there is no bound $-C/L^d$ for all $L$. The hypotheses are physical input and are not proved for any interacting theory. The states over the conformal vacuum are not treated, so the first conjecture is not refuted if it is meant for these states only. For $\mathcal N=4$ super-Yang--Mills theory with gauge group $SU(2)$, Amelkovich has a conditional theorem on states over the conformal vacuum. For the traceless energy-momentum tensor of the free massless scalar field the bound $-C/L^4$ does not hold, by explicit states of Fewster and Osterbrink; we give a short version with a coherent state of positive total energy.
+\end{abstract}
+
+\section{Introduction}
+\subsection{What is known}\label{prior}
+Quantum fields can have negative energy density. For free minimally coupled fields there are lower bounds on its averages that do not depend on the state; they go back to Ford and Roman \cite{FR95} (more references are in \cite{C}), and for the null energy see \cite{FFK}. We are concerned with fields for which such bounds are not known or do not hold.
+
+\emph{Free fields.} Fewster and Osterbrink \cite{FO} proved that averages of the energy density of the free scalar field with non-minimal coupling are unbounded from below on the Hadamard states. For the massless field in four dimensions they give explicit states of finite total energy whose energy density is below any given constant in the whole of any given bounded region of spacetime \cite[Section~3]{FO}. They add that it seems reasonable to expect that generic interacting quantum fields will not obey state-independent inequalities, as Olum and Graham \cite{OG} had argued for a particular model.
+
+\emph{Null energy in conformal field theories.} Fliss, Freivogel, Kontou and Pardo Santos \cite{FFKP} found for states made by scalar primary operators and by the energy-momentum tensor in theories with large $N$ that the smeared null energy scales at worst like the central charge. This leads them to ``a bold conjecture on the smeared null energy in (generic) interacting CFTs'', the strong conjecture ``All interacting CFTs obey a state-independent bound on the smeared null energy'' \cite[eq.~(11)]{FFKP}. They recall that the free conformally coupled scalar field does not satisfy such a bound, and they name interactions that preserve conformal invariance as an obvious way in which the conjecture could fail. We do not discuss their weak conjecture \cite[eq.~(12)]{FFKP}, which allows the bound to depend linearly on the expectation values of finitely many operators.
+
+\emph{A theorem for one theory.} Amelkovich \cite{A} gives a conditional disproof of the strong conjecture for $\mathcal N=4$ super-Yang--Mills theory with gauge group $SU(2)$ at any fixed non-zero coupling, under six hypotheses on that theory. The states there lie in the Hilbert space of the conformal vacuum, and for every mean energy $W>0$ there is one with an average below $-cW$, with an explicit $c>0$. Our theorem says nothing about that Hilbert space and gives no explicit constant. Its hypotheses are different, it is not restricted to one theory, and it covers the energy density as well as the null energy, but its states lie over other vacua. Our proof was written on 23 December 2026 without knowledge of \cite{A}, which we found on the same day. We have read its statements and have not checked its proof.
+
+\emph{Averages over spacetime.} Farnsworth, Luty and Prilepina \cite{FLP} propose for all consistent quantum field theories in four dimensions the bound $\langle T^{00}[f]\rangle\ge-C/L^4$, where $f$ has width $L$ and integral one. We discuss it in Section~\ref{saw}.
+
+\emph{Moduli spaces.} For conformal field theories with a moduli space of vacua, their operators of large charge and the form factors in the broken vacuum see Cuomo, Rastelli and Sharon \cite{CRS1,CRS2}. That the broken dilations have a Goldstone boson to which the energy-momentum tensor couples is standard; we include a proof, because the argument needs that the coupling is not zero.
+
+\subsection{Result}
+Units are $\hbar=c=1$ and the signature is $(+,-,\dots,-)$. A \emph{state over the vacuum $\Omega$} is given by a unit vector of the Hilbert space of $\Omega$ in the form domain of the smeared fields. The hypotheses (H1)--(H3) are stated in Section~\ref{hyp}.
+\begin{theorem}\label{mod}Let $d\ge3$, and consider a conformal field theory with a moduli space of vacua that satisfies {\rm(H1)--(H3)}. Let $G\in C_c^\infty(\R^d)$ be real with $\int G\ne0$, and let $t\ne0$ be a fixed causal vector, null or timelike.
+\begin{enumerate}\itemsep1pt
+\item[(a)] Over the vacuum $\Omega$ of {\rm(H2)} there is no constant $K$ such that $\int G(x/R)\langle T_{\mu\nu}(x)\rangle t^\mu t^\nu d^dx\ge-K$ for all $R>0$ and all states over $\Omega$.
+\item[(b)] There is no constant $K$ such that $\int G(x)\langle T_{\mu\nu}(x)\rangle t^\mu t^\nu d^dx\ge-K$ in all states over all vacua of the moduli space.
+\end{enumerate}\end{theorem}
+In (a) divide by $R^d$: over one vacuum in which scale invariance is broken, averages over regions of size $L$ have no lower bound $-C/L^d$ with one constant $C$ for all $L$. For one vacuum and one fixed size the theorem says nothing. The vacuum $\Omega$ sets a length, the one given by the coupling $f$ of \eqref{f}, and the argument needs $R$ large against it.
+
+\emph{Why it is true.} In a vacuum in which scale invariance is broken, the energy-momentum tensor contains a term linear in the field $\pi$ of the Goldstone boson, of the form $f\,\partial_\mu\partial_\nu\pi$. In a superposition of the vacuum and one very soft particle the linear term gives the energy density an expectation value of either sign, of first order in the amplitude of the particle, and after rescaling it grows with the size of the region faster than the quadratic term.
+
+\subsection{Limits}\label{limits}
+The hypotheses are not proved for any interacting theory. In \cite{FFKP} the states are made by local operators from the conformal vacuum. If ``all states of the theory'' includes the states over the other vacua, then by Theorem~\ref{mod}(b) the strong conjecture does not hold in an interacting theory with (H1)--(H3). If the phrase means the Hilbert space of the conformal vacuum only, our argument does not decide the conjecture, and Theorem~\ref{mod} is not a refutation. The hypothesis that would lead from one to the other is that on bounded regions the states over $\Omega$ are limits of states over the conformal vacuum (a large bubble of the other vacuum). We do not prove this for any interacting theory. The theorem says nothing about theories without a moduli space of vacua, such as generic theories without supersymmetry. For $G=1$ on a complete null line the linear term vanishes, so the averaged null energy condition is not touched.
+
+\section{Hypotheses}\label{hyp}
+Let $T_{\mu\nu}$ be the energy-momentum tensor of a conformal field theory in dimension $d\ge3$.
+\begin{enumerate}\itemsep1pt
+\item[(H1)] $T_{\mu\nu}$ is a symmetric, conserved, traceless local field of dimension $d$, and $x^\nu T_{\mu\nu}$ is the current of the dilations: the commutator of $\int x^\nu T_{0\nu}\,d^{d-1}x$ with a scalar field $O$ of dimension $\Delta$ at the origin is $\Delta O(0)$ up to a phase.
+\item[(H2)] There is a Poincar\'e invariant vacuum $\Omega$, unique in its representation and with the spectrum condition, such that $a:=\langle\Omega,O(0)\Omega\rangle\ne0$ for some such $O$ with $\Delta>0$. The moduli space contains the vacua $\Omega_\lambda$, $\lambda>0$, that arise from $\Omega$ by dilations; the states over $\Omega_\lambda$ are the images of the states over $\Omega$.
+\item[(H3)] Let $\pi$ be the massless scalar particle that $T_{\mu\nu}$ creates from $\Omega$ (step 1 below). One-particle vectors with smooth wave functions of compact support away from $p=0$ are in the form domain of the smeared field, its matrix elements are given by $\langle p'|T_{\mu\nu}(0)|p\rangle$, and for every compact set $S$ of momenta away from $0$, $\sup_{p,p'\in S/R}R^2|\langle p'|T_{\mu\nu}(0)|p\rangle|=o(R^{d-2})$ as $R\to\infty$.
+\end{enumerate}
+(H3) excludes only a strong infrared singularity of the form factor of $\pi$; if the form factor is bounded at small momentum transfer, the supremum is $O(1)$. The hypotheses can be satisfied: the free massless scalar field with the traceless energy-momentum tensor is an example, with $\Omega$ the vacuum of $\phi_0+\phi$, $O=\phi_0+\phi$ and $\phi_0\neq0$. (H2) is generally believed to hold for $\mathcal N=4$ super-Yang--Mills theory, for four-dimensional $\mathcal N=2$ theories with a Coulomb branch, and for many superconformal theories in three and six dimensions.
+
+\section{Proof of Theorem~\ref{mod}}\label{proof}
+\emph{Step 1: $T$ creates a massless scalar, with a coupling fixed by the Ward identity.} The Fourier transform of $\langle\Omega,T_{\mu\nu}(x)O(0)\Omega\rangle$ is a measure on the closed forward cone. At $p=0$ it is $\langle T_{\mu\nu}\rangle a=0$, since $\langle T_{\mu\nu}\rangle$ is a traceless multiple of $\eta_{\mu\nu}$. At $p^2>0$ covariance gives $\alpha p_\mu p_\nu+\beta\eta_{\mu\nu}$, and conservation and vanishing trace give $\alpha p^2+\beta=0=\alpha p^2+d\beta$, so $\alpha=\beta=0$. On the cone $p^2=0$, $p\neq0$, only $p_\mu p_\nu$ is left, with a constant coefficient. Hence $\langle T_{\mu\nu}(x)O(0)\rangle=-c\,\partial_\mu\partial_\nu W_0(x)$ with the massless two-point function $W_0$, and the commutator is $\langle[T_{\mu\nu}(x),O(0)]\rangle=c'\partial_\mu\partial_\nu\mathcal D(x)$ with the commutator function $\mathcal D$, $\partial_0\mathcal D(0,\vec x)=-\delta(\vec x)$; here $|c'|=|c|$, because $\langle O(0)T_{\mu\nu}(x)\rangle$ has the same form and the commutator vanishes for spacelike $x$. At time zero $\int x^i\langle[T_{0i},O(0)]\rangle=c'\int x^i\partial_i\partial_0\mathcal D=c'(d-1)$, and by (H1) this has modulus $\Delta|a|$. So $|c|=\Delta|a|/(d-1)\ne0$. The projection of $T_{\mu\nu}(h)\Omega$ to the states of mass zero is therefore not zero. It belongs to a scalar particle $\pi$ with
+\begin{equation}\langle\Omega|T_{\mu\nu}(0)|p\rangle=f\,p_\mu p_\nu,\qquad f\ne0.\label{f}\end{equation}
+Indeed, at a point $p$ of the cone the two-point function of $T_{\mu\nu}$ is a positive semidefinite form on the traceless symmetric tensors $h$ and is invariant under the stabiliser of $p$. The null rotations in the stabiliser act by unipotent matrices, and a unipotent matrix that preserves a positive definite form is the identity; so they act trivially modulo the null space of the form. The linear functionals of $h$ that are fixed by them are the multiples of $h^{\mu\nu}p_\mu p_\nu$, and the form is $|f|^2|h^{\mu\nu}p_\mu p_\nu|^2$.
+
+\emph{Step 2: scaling.} For $R>0$ let, in the representation of $\Omega$,
+\[A_R:=\int G(x/R)\,T_t(x)\,d^dx,\qquad T_t=T_{\mu\nu}t^\mu t^\nu .\]
+Since $T_t$ has dimension $d$, moving the dilation from the state to the field turns the expectation value of $\int G\,T_t\,d^dx$ in a state over $\Omega_\lambda$ into that of $A_R$ in the corresponding state over $\Omega$, with $R=\lambda$ or $1/\lambda$ according to the convention for $\Omega_\lambda$. So a constant $K$ as in (b) would satisfy
+\begin{equation}A_R\ \ge\ -K\qquad\text{for all }R>0\label{K}\end{equation}
+over $\Omega$, and (b) follows from (a). Suppose that \eqref{K} holds.
+
+\emph{Step 3: the matrix elements grow.} Let $\psi$ be smooth with compact support away from $0$ and norm one in $L^2(d^{d-1}p/2|p|)$. Then $\psi_R(p)=R^{(d-2)/2}\psi(Rp)$ has norm one; let $\Psi_R$ be its one-particle vector. With $\hat G(p)=\int e^{-ip\cdot x}G(x)\,d^dx$, counting powers,
+\[\langle\Omega|A_R|\Psi_R\rangle=f\,R^{(d-2)/2}\Lambda,\qquad \Lambda=\int\frac{d^{d-1}p}{2|p|}(t\cdot p)^2\hat G(p)\psi(p),\]
+\[\langle\Psi_R|A_R|\Psi_R\rangle=O\bigl(\sup R^2|\langle p'|T_t(0)|p\rangle|\bigr)=o(R^{d-2}),\]
+where $p,p'$ run over the support of $\psi_R$, which is $S/R$ with the support $S$ of $\psi$. As $\hat G(0)=\int G\ne0$ and $t\cdot p$ vanishes at most on one ray of the cone, we have $\Lambda\neq0$ for a suitable $\psi$ with support near $0$.
+
+\emph{Step 4.} $A_R+K\ge0$, $\langle\Omega|A_R|\Omega\rangle=0$ and $\langle\Omega|\Psi_R\rangle=0$. By the Cauchy--Schwarz inequality for this form,
+\[|f\Lambda|^2R^{d-2}\ \le\ K\bigl(\langle\Psi_R|A_R|\Psi_R\rangle+K\bigr)=K\bigl(o(R^{d-2})+K\bigr),\]
+which is false for large $R$.\hfill$\square$
+
+Only the unit vectors in the span of $\Omega$ and $\Psi_R$ were used. For the free field with the vacuum $\phi_0$, where the linear term comes from the improvement term $\phi_0\,\partial_\mu\partial_\nu\phi$, all this is elementary and $f=\phi_0(d-2)/(2(d-1))$; the point of step~1 is that $f$ is not zero in any theory with these properties.
+
+\section{The spacetime averaged weak energy condition}\label{saw}
+Farnsworth, Luty and Prilepina \cite{FLP} argue that all consistent quantum field theories in four dimensions satisfy
+\begin{equation}\langle T^{00}[f]\rangle=\int f(x)\langle T^{00}(x)\rangle d^4x\ \ge\ -\frac C{L^4}\label{sawec}\end{equation}
+for averages over a region of size $L$, $\int f=1$, in all non-singular states, with a $C$ that depends on the theory and on the shape of $f$. In a theory that satisfies (H1)--(H3) this does not hold, not even over one fixed vacuum $\Omega$ and with a $C$ that depends on it, by Theorem~\ref{mod}(a) with $f(x)=L^{-4}G(x/L)$. Without any hypothesis, the states of Fewster and Osterbrink \cite[Section~3]{FO} show that it does not hold for the free massless scalar field with the traceless energy-momentum tensor of \cite[eq.~(3.5)]{FLP}. Here is a version with a coherent state.
+\begin{lemma}\label{flp}Let $d=4$ and $T_{\mu\nu}=\partial_\mu\phi\,\partial_\nu\phi-\half\eta_{\mu\nu}(\partial\phi)^2-\frac16(\partial_\mu\partial_\nu-\eta_{\mu\nu}\Box)\phi^2$, normal ordered. For every $L$ and $K$ there is a coherent state in the vacuum Fock space, of finite total energy, with $\langle T_{00}\rangle\le-K$ at all points with $|t|\le L$, $|\vec x|\le L$.\end{lemma}
+\begin{proof}In a coherent state $\langle T_{\mu\nu}\rangle$ is the classical expression for a solution $\varphi$ of the wave equation. Take the solution with $\varphi=M+\frac16|\vec x|^2$ and $\partial_t\varphi=0$ at $t=0$ for $|\vec x|\le2L$, continued smoothly to compact support. In the region of the lemma $\varphi=M+\frac16(|\vec x|^2+3t^2)$ and
+\begin{equation}\langle T_{00}\rangle=\half\dot\varphi^2+\half|\nabla\varphi|^2-\frac16\nabla^2\varphi^2=-\frac M3+\frac{t^2}3-\frac{|\vec x|^2}{27}\,.\label{T00}\end{equation}
+Let $M$ be large. The total energy is $\half\int(\dot\varphi^2+|\nabla\varphi|^2)d^3x$, finite and positive.\end{proof}
+With a Hadamard state in place of a coherent state this is a result of Fewster and Osterbrink \cite[Section~3]{FO}, for every coupling $\xi>0$; they use states with finitely many particles and compute the total energy. The lemma only replaces their states by a coherent one, for which the computation is short. The state is non-singular in the sense of \cite{FLP}: it only adds the smooth function $\varphi$ to the field, so products of local operators have expectation values as in the vacuum.
+
+The bound in \cite{FLP} is a proposal supported by an argument; it is not stated there as a theorem. The step of the argument that does not apply here is this one: if the bound is violated, there are states with a large negative energy in regions of any size, which no local measurement distinguishes from states of negative total energy, and it is concluded that such a theory very likely has states of negative total energy or is inconsistent in another way. The authors note themselves that the total energy can be positive in such states, because positive and negative energy can be arbitrarily separated, and they find it hard to believe that this does not signal an instability; they also write that an instability is not demonstrated. Lemma~\ref{flp} shows that it need not: the theory is free, and its total energy is never negative. The negative part of the energy density is the divergence $-\frac16\nabla^2\varphi^2$, whose integral is zero, so it is compensated around the region, however large the region is.
+
+The inequalities for the three-point function of $T_{\mu\nu}$ in \cite{FLP} are not affected: they are weaker than the bounds of Hofman and Maldacena \cite{HM}, which are proved in \cite{HLM} for unitary, parity-preserving theories with a unique energy-momentum tensor.
+
+\section*{Programs}
+The folder \texttt{programs} of \url{https://github.com/arhancanli/quantavane-moduli-energy-bound} contains two short programs. \texttt{coherent\_state.py} checks Lemma~\ref{flp} in exact arithmetic with polynomials: the wave equation, conservation, vanishing trace and \eqref{T00}. \texttt{one\_particle.py} checks for $d=3,\dots,8$ in exact arithmetic that the functionals fixed by the null rotations in step~1 are the multiples of $h^{\mu\nu}p_\mu p_\nu$, checks the value of $f$ for the free field, and computes for the free field in four dimensions, in floating point and with a Gaussian $G$, the lowest expectation value of $A_R$ in the span of $\Omega$ and $\Psi_R$ for four values of $R$. Both contain controls, that is, wrong statements that they have to reject. No proof depends on a program.
+
+\section*{Statement on the use of artificial intelligence, and status}
+AI tools were used for assistance in all parts of this work: finding and writing the proofs, the programs, the literature search, the internal checks and the text. The author takes responsibility for the content. This is a preprint. It has not been peer reviewed, and nobody outside the project has checked it. The proofs have not been formalized in a proof assistant. Sharp inequalities for free fields, from the same work, are in \cite{C}.
+
+\begin{thebibliography}{99}\small\setlength{\itemsep}{1pt}
+\bibitem{A} A.~Amelkovich, Smeared null energy is unbounded below in N = 4 SU(2) super-Yang--Mills theory: a conditional proof, preprint, alphaXiv (22 December 2026), \url{https://www.alphaxiv.org/abs/2612.smeared-null-energy-super-yang-mills}.
+\bibitem{C} A.~Canli, Sharp quantum energy inequalities for free massless fields: stationary worldlines and Lorentzian sampling, preprint (December 2026), \url{https://github.com/arhancanli/quantavane-sharp-energy-inequalities}.
+\bibitem{CRS1} G.~Cuomo, L.~Rastelli, A.~Sharon, Moduli spaces in CFT: bootstrap equation in a perturbative example, arXiv:2406.02679 (2024).
+\bibitem{CRS2} G.~Cuomo, L.~Rastelli, A.~Sharon, Moduli spaces in CFT: large charge operators, arXiv:2406.19441 (2024).
+\bibitem{FLP} K.~Farnsworth, M.~A.~Luty, V.~Prilepina, Positive energy conditions in 4D conformal field theory, JHEP 10 (2016) 001, arXiv:1512.01592.
+\bibitem{FO} C.~J.~Fewster, L.~W.~Osterbrink, Quantum energy inequalities for the non-minimally coupled scalar field, J.\ Phys.\ A 41 (2008) 025402, arXiv:0708.2450.
+\bibitem{FFK} J.~R.~Fliss, B.~Freivogel, E.-A.~Kontou, The double smeared null energy condition, SciPost Phys.\ 14 (2023) 024, arXiv:2111.05772.
+\bibitem{FFKP} J.~R.~Fliss, B.~Freivogel, E.-A.~Kontou, D.~Pardo Santos, How negative can null energy be in large N CFTs?, SciPost Phys.\ 19 (2025) 087, arXiv:2412.10618. Equation numbers are those of the journal.
+\bibitem{FR95} L.~H.~Ford, T.~A.~Roman, Averaged energy conditions and quantum inequalities, Phys.\ Rev.\ D 51 (1995) 4277--4286, arXiv:gr-qc/9410043.
+\bibitem{HLM} D.~M.~Hofman, D.~Li, D.~Meltzer, D.~Poland, F.~Rejon-Barrera, A proof of the conformal collider bounds, JHEP 06 (2016) 111, arXiv:1603.03771.
+\bibitem{HM} D.~M.~Hofman, J.~Maldacena, Conformal collider physics: energy and charge correlations, JHEP 05 (2008) 012, arXiv:0803.1467.
+\bibitem{OG} K.~D.~Olum, N.~Graham, Static negative energies near a domain wall, Phys.\ Lett.\ B 554 (2003) 175--179, arXiv:gr-qc/0205134.
+\end{thebibliography}
+\end{document}

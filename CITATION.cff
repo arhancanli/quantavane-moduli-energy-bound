@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: "If you use this paper or the programs, please cite them as below. For N = 4 super-Yang-Mills theory with gauge group SU(2) see also A. Amelkovich, alphaXiv, 22 December 2026."
+title: "Averaged energy in conformal field theories with a moduli space of vacua: a conditional theorem"
+authors:
+  - family-names: Canli
+    given-names: Arhan
+    affiliation: Quantavane
+    email: arhan@quantavane.com
+date-released: 2026-12-24
+version: "1.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/arhancanli/quantavane-moduli-energy-bound"
+preferred-citation:
+  type: article
+  title: "Averaged energy in conformal field theories with a moduli space of vacua: a conditional theorem"
+  authors:
+    - family-names: Canli
+      given-names: Arhan
+      affiliation: Quantavane
+  year: 2026
+  url: "https://github.com/arhancanli/quantavane-moduli-energy-bound"
+references:
+  - type: article
+    title: "How negative can null energy be in large N CFTs?"
+    authors:
+      - family-names: Fliss
+        given-names: Jackson R.
+      - family-names: Freivogel
+        given-names: Ben
+      - family-names: Kontou
+        given-names: Eleni-Alexandra
+      - family-names: Pardo Santos
+        given-names: Diego
+    year: 2025
+    doi: 10.21468/SciPostPhys.19.4.087
+  - type: article
+    title: "Smeared null energy is unbounded below in N = 4 SU(2) super-Yang-Mills theory: a conditional proof"
+    authors:
+      - family-names: Amelkovich
+        given-names: Anastasia
+    year: 2026
+    notes: "alphaXiv preprint, 22 December 2026"
+  - type: article
+    title: "Positive energy conditions in 4D conformal field theory"
+    authors:
+      - family-names: Farnsworth
+        given-names: Kara
+      - family-names: Luty
+        given-names: Markus A.
+      - family-names: Prilepina
+        given-names: Valentina
+    year: 2016
+    url: "https://arxiv.org/abs/1512.01592"
